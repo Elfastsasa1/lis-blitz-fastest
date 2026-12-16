@@ -1,8 +1,8 @@
 # lis-blitz-fastest
 
 [![make.fun · u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3](https://make.fun/badge/u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3.svg)](https://make.fun/bounty/u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3)
-[![rank](https://make.fun/badge/u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3/OWNER/REPO/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3)
-[![reward](https://make.fun/badge/u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3/OWNER/REPO/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3)
+[![rank](https://make.fun/badge/u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3/Elfastsasa1/lis-blitz-fastest/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3)
+[![reward](https://make.fun/badge/u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3/Elfastsasa1/lis-blitz-fastest/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3)
 
 Exact longest strictly increasing subsequence solver, written for speed in pure Python 3.13
 (standard library only). It reads one test file, solves every sequence in it with patience
